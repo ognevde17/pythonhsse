@@ -1,0 +1,55 @@
+Статистика,Значение
+median_size,20000
+most_starred,
+  name,react
+  language,JavaScript
+  stars,200000
+  forks,40000
+  size,30000
+  commits,15000
+  description,JavaScript library for building user interfaces
+repos_without_language,Количество: 6
+  mongodb,"Stars: 38000, Commits: 20000"
+  elasticsearch,"Stars: 65000, Commits: 42000"
+  git,"Stars: 48000, Commits: 9500"
+  sublime-text,"Stars: 25000, Commits: 5500"
+  eclipse,"Stars: 3800, Commits: 25000"
+top_commits,Количество: 10
+  kubernetes,"Stars: 100000, Commits: 95000"
+  vscode,"Stars: 150000, Commits: 85000"
+  postgres,"Stars: 13000, Commits: 55000"
+  mysql,"Stars: 9000, Commits: 48000"
+  tensorflow,"Stars: 175000, Commits: 45000"
+language_distribution,
+  Python,9
+  JavaScript,15
+  Go,3
+  Java,3
+  TypeScript,3
+  PHP,1
+  Ruby,1
+  C,6
+  Unknown,6
+  Lisp,1
+  CSS,2
+average_stars_by_language,
+  Python,65666.66666666667
+  JavaScript,83266.66666666667
+  Go,58000.0
+  Java,34000.0
+  TypeScript,109000.0
+  PHP,75000.0
+  Ruby,54000.0
+  C,22750.0
+  Unknown,29966.666666666668
+  Lisp,4200.0
+  CSS,117500.0
+totals,
+  total_forks,862100
+  total_stars,3127500
+largest_repos,Количество: 5
+  tensorflow,"Stars: 175000, Commits: 45000"
+  pytorch,"Stars: 70000, Commits: 32000"
+  kubernetes,"Stars: 100000, Commits: 95000"
+  intellij,"Stars: 16000, Commits: 15000"
+  node,"Stars: 95000, Commits: 28000"

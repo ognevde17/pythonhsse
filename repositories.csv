@@ -1,0 +1,51 @@
+name,language,stars,forks,size,commits,description
+django,Python,70000,28000,50000,30000,High-level Python web framework
+react,JavaScript,200000,40000,30000,15000,JavaScript library for building user interfaces
+vue,JavaScript,200000,30000,25000,12000,Progressive JavaScript framework
+tensorflow,Python,175000,88000,120000,45000,Machine learning framework
+kubernetes,Go,100000,36000,80000,95000,Container orchestration system
+flask,Python,65000,16000,8000,7500,Lightweight Python web framework
+express,JavaScript,60000,10000,5000,5000,Fast Node.js web framework
+spring-boot,Java,68000,44000,35000,25000,Java application framework
+pytorch,Python,70000,19000,95000,32000,Deep learning framework
+angular,TypeScript,90000,23000,40000,18000,Platform for building web applications
+laravel,PHP,75000,24000,18000,22000,PHP web application framework
+rails,Ruby,54000,21000,28000,35000,Ruby web framework
+fastapi,Python,65000,5400,3000,3500,Modern Python web framework
+nextjs,JavaScript,110000,24000,12000,8000,React framework for production
+django-rest,Python,26000,6500,4500,4000,Powerful REST framework for Django
+node,JavaScript,95000,26000,60000,28000,JavaScript runtime built on Chrome V8
+redis,C,60000,23000,15000,12000,In-memory data structure store
+postgres,C,13000,4000,45000,55000,Advanced open source database
+mongodb,,38000,9000,35000,20000,NoSQL database program
+docker,Go,66000,18000,40000,8500,Platform for developing apps in containers
+kubernetes-client,Go,8000,2500,3500,4200,Kubernetes client library
+numpy,Python,24000,8000,22000,25000,Scientific computing with Python
+pandas,Python,40000,17000,28000,22000,Data analysis and manipulation tool
+scikit-learn,Python,56000,27000,18000,28000,Machine learning library
+mysql,C,9000,3500,38000,48000,Open-source relational database
+elasticsearch,,65000,13000,55000,42000,Distributed search and analytics engine
+nginx,C,19000,6000,12000,8000,HTTP and reverse proxy server
+apache,C,3500,2000,20000,32000,Open-source HTTP server
+webpack,JavaScript,64000,8500,6000,7500,Module bundler for JavaScript
+babel,JavaScript,43000,5600,4000,6500,JavaScript compiler
+jest,JavaScript,42000,6200,5500,5000,JavaScript testing framework
+mocha,JavaScript,22000,3000,2500,4500,JavaScript test framework
+git,,48000,11000,15000,9500,Distributed version control system
+vim,C,32000,4500,25000,18000,Highly configurable text editor
+emacs,Lisp,4200,1400,35000,28000,Extensible text editor
+vscode,TypeScript,150000,26000,45000,85000,Code editor by Microsoft
+sublime-text,,25000,3500,8000,5500,Sophisticated text editor
+atom,JavaScript,60000,17000,22000,35000,Hackable text editor
+pycharm,Java,18000,2500,60000,12000,Python IDE
+intellij,Java,16000,3800,70000,15000,Java IDE
+eclipse,,3800,2200,55000,25000,IDE for Java and more
+bootstrap,CSS,165000,78000,8000,11000,Front-end framework
+tailwind,CSS,70000,3500,2500,4500,Utility-first CSS framework
+material-ui,JavaScript,88000,29000,12000,15000,React UI framework
+ant-design,TypeScript,87000,38000,18000,20000,Enterprise UI design language
+jquery,JavaScript,58000,20000,10000,6500,Fast JavaScript library
+lodash,JavaScript,57000,6800,3500,2800,JavaScript utility library
+axios,JavaScript,102000,10500,2000,2500,Promise based HTTP client
+moment,JavaScript,48000,7200,3000,4200,Parse and display dates in JavaScript
+

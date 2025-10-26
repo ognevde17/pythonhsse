@@ -1,0 +1,237 @@
+{
+  "median_size": 20000,
+  "most_starred": {
+    "name": "react",
+    "language": "JavaScript",
+    "stars": 200000,
+    "forks": 40000,
+    "size": 30000,
+    "commits": 15000,
+    "description": "JavaScript library for building user interfaces"
+  },
+  "repos_without_language": [
+    {
+      "name": "mongodb",
+      "language": null,
+      "stars": 38000,
+      "forks": 9000,
+      "size": 35000,
+      "commits": 20000,
+      "description": "NoSQL database program"
+    },
+    {
+      "name": "elasticsearch",
+      "language": null,
+      "stars": 65000,
+      "forks": 13000,
+      "size": 55000,
+      "commits": 42000,
+      "description": "Distributed search and analytics engine"
+    },
+    {
+      "name": "git",
+      "language": null,
+      "stars": 48000,
+      "forks": 11000,
+      "size": 15000,
+      "commits": 9500,
+      "description": "Distributed version control system"
+    },
+    {
+      "name": "sublime-text",
+      "language": null,
+      "stars": 25000,
+      "forks": 3500,
+      "size": 8000,
+      "commits": 5500,
+      "description": "Sophisticated text editor"
+    },
+    {
+      "name": "eclipse",
+      "language": null,
+      "stars": 3800,
+      "forks": 2200,
+      "size": 55000,
+      "commits": 25000,
+      "description": "IDE for Java and more"
+    },
+    {
+      "name": null,
+      "language": null,
+      "stars": null,
+      "forks": null,
+      "size": null,
+      "commits": null,
+      "description": null
+    }
+  ],
+  "top_commits": [
+    {
+      "name": "kubernetes",
+      "language": "Go",
+      "stars": 100000,
+      "forks": 36000,
+      "size": 80000,
+      "commits": 95000,
+      "description": "Container orchestration system"
+    },
+    {
+      "name": "vscode",
+      "language": "TypeScript",
+      "stars": 150000,
+      "forks": 26000,
+      "size": 45000,
+      "commits": 85000,
+      "description": "Code editor by Microsoft"
+    },
+    {
+      "name": "postgres",
+      "language": "C",
+      "stars": 13000,
+      "forks": 4000,
+      "size": 45000,
+      "commits": 55000,
+      "description": "Advanced open source database"
+    },
+    {
+      "name": "mysql",
+      "language": "C",
+      "stars": 9000,
+      "forks": 3500,
+      "size": 38000,
+      "commits": 48000,
+      "description": "Open-source relational database"
+    },
+    {
+      "name": "tensorflow",
+      "language": "Python",
+      "stars": 175000,
+      "forks": 88000,
+      "size": 120000,
+      "commits": 45000,
+      "description": "Machine learning framework"
+    },
+    {
+      "name": "elasticsearch",
+      "language": null,
+      "stars": 65000,
+      "forks": 13000,
+      "size": 55000,
+      "commits": 42000,
+      "description": "Distributed search and analytics engine"
+    },
+    {
+      "name": "rails",
+      "language": "Ruby",
+      "stars": 54000,
+      "forks": 21000,
+      "size": 28000,
+      "commits": 35000,
+      "description": "Ruby web framework"
+    },
+    {
+      "name": "atom",
+      "language": "JavaScript",
+      "stars": 60000,
+      "forks": 17000,
+      "size": 22000,
+      "commits": 35000,
+      "description": "Hackable text editor"
+    },
+    {
+      "name": "pytorch",
+      "language": "Python",
+      "stars": 70000,
+      "forks": 19000,
+      "size": 95000,
+      "commits": 32000,
+      "description": "Deep learning framework"
+    },
+    {
+      "name": "apache",
+      "language": "C",
+      "stars": 3500,
+      "forks": 2000,
+      "size": 20000,
+      "commits": 32000,
+      "description": "Open-source HTTP server"
+    }
+  ],
+  "language_distribution": {
+    "Python": 9,
+    "JavaScript": 15,
+    "Go": 3,
+    "Java": 3,
+    "TypeScript": 3,
+    "PHP": 1,
+    "Ruby": 1,
+    "C": 6,
+    "Unknown": 6,
+    "Lisp": 1,
+    "CSS": 2
+  },
+  "average_stars_by_language": {
+    "Python": 65666.66666666667,
+    "JavaScript": 83266.66666666667,
+    "Go": 58000.0,
+    "Java": 34000.0,
+    "TypeScript": 109000.0,
+    "PHP": 75000.0,
+    "Ruby": 54000.0,
+    "C": 22750.0,
+    "Unknown": 29966.666666666668,
+    "Lisp": 4200.0,
+    "CSS": 117500.0
+  },
+  "totals": {
+    "total_forks": 862100,
+    "total_stars": 3127500
+  },
+  "largest_repos": [
+    {
+      "name": "tensorflow",
+      "language": "Python",
+      "stars": 175000,
+      "forks": 88000,
+      "size": 120000,
+      "commits": 45000,
+      "description": "Machine learning framework"
+    },
+    {
+      "name": "pytorch",
+      "language": "Python",
+      "stars": 70000,
+      "forks": 19000,
+      "size": 95000,
+      "commits": 32000,
+      "description": "Deep learning framework"
+    },
+    {
+      "name": "kubernetes",
+      "language": "Go",
+      "stars": 100000,
+      "forks": 36000,
+      "size": 80000,
+      "commits": 95000,
+      "description": "Container orchestration system"
+    },
+    {
+      "name": "intellij",
+      "language": "Java",
+      "stars": 16000,
+      "forks": 3800,
+      "size": 70000,
+      "commits": 15000,
+      "description": "Java IDE"
+    },
+    {
+      "name": "node",
+      "language": "JavaScript",
+      "stars": 95000,
+      "forks": 26000,
+      "size": 60000,
+      "commits": 28000,
+      "description": "JavaScript runtime built on Chrome V8"
+    }
+  ]
+}
